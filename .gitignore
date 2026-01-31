@@ -1,0 +1,11 @@
+build/
+*.o
+*.elf
+*.bin
+*.uf2
+.vscode/
+
+
+
+
+
